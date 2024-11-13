@@ -1,11 +1,11 @@
-- build script
 - documentation
+- container build
+- build script
 - testing
   - manual exploratory test
   - unit test
   - pact test
   - e2e test
-- container build
 - CI
 - logging
 - monitoring & alerting
