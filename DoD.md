@@ -1,11 +1,12 @@
-- documentation
-- container build
-- build script
+- documentation (step 1)
+- container build (step 1)
+- build script (step 1)
 - testing
-  - manual exploratory test
-  - unit test
-  - pact test
-  - e2e test
-- CI
-- logging
-- monitoring & alerting
+  - manual exploratory test (step 1)
+  - unit test (step 1)
+  - pact test (step 2)
+  - e2e test (step 2)
+- CI (step 1)
+- CD (step 2)
+- logging (step 1)
+- monitoring & alerting (step 2)
