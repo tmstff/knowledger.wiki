@@ -1,0 +1,7 @@
+- build script
+- documentation
+- unit test
+- container build
+- CI
+- logging
+- manual exploratory test
