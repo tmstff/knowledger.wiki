@@ -1,4 +1,6 @@
-- documentation (step 1)
+- documentation
+  - README.md (step 1)
+  - decision records (step 1)
 - container build (step 1)
 - build script (step 1)
 - testing
